@@ -10,6 +10,11 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Cart from "./pages/Cart";
 import Login from "./pages/Login";
+import AdminProducts from "./pages/AdminProducts";
+import AdminMessages from "./pages/AdminMessages";
+
+
+
 
 import "./styles/Layout.css";
 import "./styles/Responsive.css";
@@ -97,6 +102,9 @@ function App() {
               }
             />
             <Route path="/login" element={<Login />} />
+          
+<Route path="/admin" element={<AdminProducts />} />
+<Route path="/admin/messages" element={<AdminMessages />} />
           </Routes>
         </main>
         <Footer />

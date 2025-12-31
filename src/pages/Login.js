@@ -21,7 +21,7 @@ function Login() {
     }
 
     alert("Login successfully");
-    navigate("/");
+    navigate("/admin");
     setForm({ email: "", password: "" });
     setError("");
   };
